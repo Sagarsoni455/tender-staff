@@ -1,0 +1,202 @@
+/* ==========================================================================
+   General Body and Base Styles
+   ========================================================================== */
+
+/* Universal box-sizing rule to make layout calculations more intuitive. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #495057;
+    background-color: #f4f7fc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* A container class to center content and limit its width on larger screens. */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ==========================================================================
+   Hero Section
+   ========================================================================== */
+.hero-section-animated {
+    padding: 60px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #f3f6ff 0%, #e1e9ff 100%);
+    border-bottom: 1px solid #dee2e6;
+}
+
+.hero-section-animated h1 {
+    font-weight: 700;
+    color: #030f27;
+    animation: fadeInDown 1s ease-out;
+}
+
+.hero-section-animated .lead {
+    color: #555;
+    animation: fadeInUp 1s ease-out;
+}
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================================================
+   Contact Page: Main Section Styles
+   ========================================================================== */
+
+.contact-section {
+    padding: 50px 0;
+}
+
+.contact-section .text-center {
+    margin-bottom: 50px;
+}
+.contact-section h1.section-title {
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #030f27;
+    margin-bottom: 20px;
+}
+
+.contact-section .section-subtitle {
+    font-size: 1.1em;
+    color: #6c757d;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+/* ==========================================================================
+   Contact Page: Container and Form Styles (Frosted Glass Effect)
+   ========================================================================== */
+   
+.contact-container {
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-container h3 {
+    color: #030f27;
+    font-weight: 600;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #fdbe33;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #495057;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: #f8f9fa;
+    color: #495057;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #fdbe33;
+    box-shadow: 0 0 0 0.25rem rgba(253, 190, 51, 0.25);
+}
+
+.contact-form .btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1em;
+    font-weight: 600;
+    background-color: #fdbe33;
+    color: #030f27;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.contact-form .btn:hover {
+    background-color: #e4a91a;
+}
+
+
+/* ==========================================================================
+   Contact Page: Info Panel and Map Styles
+   ========================================================================== */
+
+.info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-list li {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    color: #495057;
+    display: flex;
+    align-items: center;
+}
+
+.info-list li i {
+    font-size: 1.2em;
+    color: #fdbe33;
+    margin-right: 15px;
+    width: 25px;
+    text-align: center;
+}
+
+.map-container {
+    margin-top: 30px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 767.98px) {
+    .contact-container {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+}

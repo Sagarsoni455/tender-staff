@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>TenderStaff - Background Verification</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Construction Company Website Template" name="keywords">
+        <meta content="Construction Company Website Template" name="description">
+
+        <!-- Favicon -->
+        <link href="img/favicon.ico" rel="icon">
+
+        <!-- Google Font -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+        <!-- CSS Libraries -->
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet"> 
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/slick/slick.css" rel="stylesheet">
+        <link href="lib/slick/slick-theme.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/base.css" rel="stylesheet">
+        <link href="css/Background-Verification.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="wrapper">
+            <!-- Top Bar Start -->
+            <div class="top-bar">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <div class="col-lg-4 col-md-12">
+                            <div class="logo">
+                                <a href="Home.html">
+                                    <h1>TenderStaff</h1>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 col-md-7 d-none d-lg-block">
+                            <div class="row">
+                                <div class="col-4">
+                                    <div class="top-bar-item">
+                                        <div class="top-bar-icon">
+                                            <i class="flaticon-calendar"></i>
+                                        </div>
+                                        <div class="top-bar-text">
+                                            <h3>Opening Hour</h3>
+                                            <p>Mon - Fri, 8:00 - 9:00</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="top-bar-item">
+                                        <div class="top-bar-icon">
+                                            <i class="flaticon-call"></i>
+                                        </div>
+                                        <div class="top-bar-text">
+                                            <h3>Call Us</h3>
+                                            <p>+012 345 6789</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="top-bar-item">
+                                        <div class="top-bar-icon">
+                                            <i class="flaticon-send-mail"></i>
+                                        </div>
+                                        <div class="top-bar-text">
+                                            <h3>Email Us</h3>
+                                            <p>info@example.com</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Top Bar End -->
+
+            <!-- Nav Bar Start -->
+            <div class="nav-bar">
+                <div class="container-fluid">
+                    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+                        <a href="#" class="navbar-brand">MENU</a>
+                        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                            <div class="navbar-nav mr-auto">
+                                <a href="Home" class="nav-item nav-link">Home</a>
+                                <a href="why-choose-us" class="nav-item nav-link">Why Choose Us</a>
+                                <a href="service" class="nav-item nav-link">Service</a>
+                                <a href="jobs" class="nav-item nav-link">Job</a>
+                                <a href="background-verification-form" class="nav-item nav-link active">Background Verification</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <!-- Nav Bar End -->
+            
+            <main>
+                <section class="hero-section-animated">
+                    <div class="container">
+                        <h1 class="display-4">Background Verification</h1>
+                        <p class="lead mx-auto" style="max-width: 800px;">
+                            Please fill out the form below to complete your background verification process. All information provided will be handled with the utmost confidentiality.
+                        </p>
+                    </div>
+                </section>
+
+                <div id="verificationFormContainer" class="verification-form-container">
+                    <form id="backgroundVerificationForm" method="POST" enctype="multipart/form-data" novalidate>
+
+                        <div class="progress mb-4" style="height: 25px;">
+                            <div class="progress-bar" role="progressbar" style="width: 33.33%;">Step 1 of 3</div>
+                        </div>
+
+                        <div class="form-step active">
+                            <h3 class="form-section-title">Basic Information</h3>
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label">Candidate First Name *</label><input type="text" class="form-control" name="candidate_first_name" required></div>
+                                <div class="col-md-6"><label class="form-label">Candidate Last Name *</label><input type="text" class="form-control" name="candidate_last_name" required></div>
+                                <div class="col-md-6"><label class="form-label">Father's First Name</label><input type="text" class="form-control" name="father_first_name"></div>
+                                <div class="col-md-6"><label class="form-label">Father's Last Name</label><input type="text" class="form-control" name="father_last_name"></div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Gender</label>
+                                    <select class="form-select form-control" name="gender">
+                                        <option>Male</option>
+                                        <option>Female</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6"><label class="form-label">Date of Birth *</label><input type="date" class="form-control" name="dob" required></div>
+                                <div class="col-md-6"><label class="form-label">Permanent Address *</label><textarea class="form-control" name="permanent_address" required></textarea></div>
+                                <div class="col-md-6"><label class="form-label">Present Address *</label><textarea class="form-control" name="present_address" required></textarea></div>
+                                <div class="col-md-6"><label class="form-label">Phone *</label><input type="tel" class="form-control" name="phone" value="+91" required></div>
+                                <div class="col-md-6"><label class="form-label">Email Address *</label><input type="email" class="form-control" name="email" required></div>
+                                <div class="col-md-6"><label class="form-label">Nearest Police Station</label><input type="text" class="form-control" name="police_station"></div>
+                                <div class="col-md-6"><label class="form-label">Place of Birth</label><input type="text" class="form-control" name="birth_place"></div>
+                            </div>
+                            <div class="d-flex justify-content-end mt-4">
+                                <button type="button" class="btn btn-primary next-step">Next <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <h3 class="form-section-title">Employment & Bank Details</h3>
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label">UAN (EPFO) Number</label><input type="text" class="form-control" name="uan_number"></div>
+                                <div class="col-md-6"><label class="form-label">ESIC Number</label><input type="text" class="form-control" name="esic_number"></div>
+                                <div class="col-md-6"><label class="form-label">Aadhar Number *</label><input type="text" class="form-control" name="aadhar_number" required></div>
+                                <div class="col-md-6"><label class="form-label">PAN Number *</label><input type="text" class="form-control" name="pan_number" required></div>
+                                <div class="col-md-6"><label class="form-label">Upload Aadhar *</label><input type="file" class="form-control" name="aadhar_upload" required></div>
+                                <div class="col-md-6"><label class="form-label">Upload PAN *</label><input type="file" class="form-control" name="pan_upload" required></div>
+                                <div class="col-md-12"><label class="form-label">Upload Bank Passbook / Cancel Cheque *</label><input type="file" class="form-control" name="bank_upload" required></div>
+                                <div class="col-md-12"><label class="form-label">Upload Educational Documents *</label><input type="file" class="form-control" name="education_upload" multiple required></div>
+                            </div>
+                            <div class="d-flex justify-content-between mt-4">
+                                <button type="button" class="btn btn-secondary prev-step"><i class="fas fa-arrow-left"></i> Previous</button>
+                                <button type="button" class="btn btn-primary next-step">Next <i class="fas fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <h3 class="form-section-title">Declaration</h3>
+                            <div class="form-check mt-4 fs-5">
+                                <input class="form-check-input" type="checkbox" id="declaration" name="declaration" required>
+                                <label class="form-check-label" for="declaration">I hereby declare that the information provided above is true and correct to the best of my knowledge.</label>
+                            </div>
+                            <div class="d-flex justify-content-between mt-4">
+                                <button type="button" class="btn btn-secondary prev-step"><i class="fas fa-arrow-left"></i> Previous</button>
+                                <button type="submit" class="btn btn-success">Submit Application <i class="fas fa-check"></i></button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </main>
+
+<!-- Footer Start -->
+            <div class="footer wow fadeIn" data-wow-delay="0.3s">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="footer-contact">
+                                <h2>Office Contact</h2>
+                                <p><i class="fa fa-map-marker-alt"></i>123 Street, New York, USA</p>
+                                <p><i class="fa fa-phone-alt"></i>+012 345 67890</p>
+                                <p><i class="fa fa-envelope"></i>info@example.com</p>
+                                <div class="footer-social">
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="footer-link">
+                                <h2>Services</h2>
+                                <a href="service">Identity Verification</a>
+                                <a href="service">Employment History</a>
+                                <a href="service">Architecture Design</a>
+                                <a href="service">Criminal Background</a>
+                                <a href="#">Education Verification</a>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="footer-link">
+                                <h2>Useful Pages</h2>
+                                <a href="why-choose-us">why choose us</a>
+                                <a href="contact">Contact Us</a>
+                                <a href="jobs">Jobs</a>
+                                <a href="background-verification-form">Background Verification</a>
+                                <a href="job-registrations">NEW JOBS REGISTRATIONS</a>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="newsletter">
+                                <h2>Newsletter</h2>
+                                <p>
+                                    Lorem ipsum dolor sit amet elit. Phasellus nec pretium mi. Curabitur facilisis ornare velit non vulpu
+                                </p>
+                                <div class="form">
+                                    <input class="form-control" placeholder="Email here">
+                                    <button class="btn">Submit</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container footer-menu">
+                    <div class="f-menu">
+                        <a href="#">Terms of use</a>
+                        <a href="#">Privacy policy</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">Help</a>
+                        <a href="#">FQAs</a>
+                    </div>
+                </div>
+                <div class="container copyright">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p>&copy; <a href="#">TenderStaff</a>, All Right Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer End -->
+
+            <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+        </div>
+
+        <!-- JavaScript Libraries -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/wow/wow.min.js"></script>
+        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+        <script src="lib/isotope/isotope.pkgd.min.js"></script>
+        <script src="lib/lightbox/js/lightbox.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        <script src="lib/counterup/counterup.min.js"></script>
+        <script src="lib/slick/slick.min.js"></script>
+
+        <!-- Template Javascript -->
+        <script src="js/index.js"></script>
+        <script src="js/background-verification-form.js"></script>
+    </body>
+</html>

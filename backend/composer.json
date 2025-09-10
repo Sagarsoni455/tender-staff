@@ -1,0 +1,23 @@
+{
+        "name": "tenderstaff/backend",
+        "description": "Backend API for TenderStaff application",
+        "type": "project",
+        "require": {
+            "php": ">=8.0.0",
+            "firebase/php-jwt": "^6.11",
+            "guzzlehttp/guzzle": "^7.0",
+            "vlucas/phpdotenv": "^5.4",
+                "twbs/bootstrap": "^5.3"
+        },
+        "config": {
+            "platform": {
+                "php": "8.0.30"
+            }
+        },
+        "authors": [
+            {
+                "name": "Sagar Soni",
+                "email": "sagarsoni70244@gmail.com"
+            }
+        ]
+    }

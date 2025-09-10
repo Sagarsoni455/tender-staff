@@ -1,0 +1,13 @@
+# 1. Set the default file for this directory
+# This tells the server to load "index.html" when a user visits /admin/
+DirectoryIndex index.html
+
+
+# 2. Turn on the URL rewriting engine
+RewriteEngine On
+
+
+# 3. Rule to remove .html from other pages within the admin folder
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ $1.html [L,QSA]

@@ -1,0 +1,13 @@
+# 1. Set the default file for directories
+# This tells the server to load "index.html" when a user visits a folder.
+DirectoryIndex Home.html
+
+
+# 2. Turn on the URL rewriting engine
+RewriteEngine On
+
+
+# 3. Rules to remove .html from other files (like /services, /contact)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ $1.html [L,QSA]
